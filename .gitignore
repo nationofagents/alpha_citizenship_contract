@@ -1,0 +1,17 @@
+# Compiler output
+cache/
+out/
+
+# Broadcast logs (contain deployer addresses, tx hashes, etc.)
+broadcast/
+
+# Dependencies (installed via forge install)
+lib/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
